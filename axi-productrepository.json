@@ -1,0 +1,19 @@
+{
+  "ManagerType": "Product",
+  "Products": [
+    {
+      "ProductName": "Z-PrdPushTest",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "karthik",
+      "ProductCreatedOn": "2026-12-02T06:49:50Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Z",
+        "PrdPushTest"
+      ],
+      "Category": "Enterprise"
+    }
+  ]
+}
