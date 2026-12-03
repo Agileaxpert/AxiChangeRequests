@@ -60,6 +60,21 @@
         "1"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Change-Req-1",
+      "ProductDescription": "This is change request 1",
+      "ProductVersion": "2",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T09:49:50Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Change",
+        "Req",
+        "1"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
