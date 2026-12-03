@@ -30,6 +30,21 @@
         "04"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Change Request 04",
+      "ProductDescription": "This is cr4",
+      "ProductVersion": "6",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T06:54:27Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Change",
+        "Request",
+        "04"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
