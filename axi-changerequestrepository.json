@@ -223,6 +223,21 @@
         "08"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Change Request 10",
+      "ProductDescription": "This is CR 10",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-10T11:19:23Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Change",
+        "Request",
+        "10"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
