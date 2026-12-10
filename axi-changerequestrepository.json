@@ -208,6 +208,21 @@
         "09"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Change Request 08",
+      "ProductDescription": "This is CR08",
+      "ProductVersion": "2",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-10T11:14:40Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Change",
+        "Request",
+        "08"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
