@@ -90,6 +90,21 @@
         "07"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Change Request 07",
+      "ProductDescription": "This is CR07",
+      "ProductVersion": "2",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-10T10:08:08Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Change",
+        "Request",
+        "07"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
