@@ -253,6 +253,21 @@
         "10"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Change Request 11",
+      "ProductDescription": "This is CR11",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-11T09:45:43Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Change",
+        "Request",
+        "11"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
