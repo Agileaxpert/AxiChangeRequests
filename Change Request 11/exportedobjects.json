@@ -2,5 +2,9 @@
   "version1": {
     "tstruct": "Action Desktop (dsrcp),Without caption tst ss 1 (wctst),Dropdown Test Save Normalized (dtsn),Inform Delay (infor)"
   },
-  "latest": "version1"
+  "latest": "version2",
+  "version2": {
+    "tstruct": "Action Desktop (dsrcp),Without caption tst ss 1 (wctst),Dropdown Test Save Normalized (dtsn),Inform Delay (infor),Task Complete (taskc)",
+    "iview": "iviewpopupondubleclick (iview31),iview26 (iview26),SmokeTest52\u0C47\u0C4B\u0C40\u0C17\u0C41\u0C4B\u0C38\u0C4B (ST52)"
+  }
 }
