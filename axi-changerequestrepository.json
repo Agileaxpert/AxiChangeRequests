@@ -298,6 +298,21 @@
         "12"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Change Request 12",
+      "ProductDescription": "This is CR12",
+      "ProductVersion": "2",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-11T10:44:08Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Change",
+        "Request",
+        "12"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
